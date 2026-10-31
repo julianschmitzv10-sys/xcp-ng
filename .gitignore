@@ -7,3 +7,9 @@ artifacts/
 */terraform/*.tfstate.*
 */terraform/crash.log
 */terraform/crash.*.log
+
+#direnv
+.env
+.env.*
+.envrc.local
+.direnv/
