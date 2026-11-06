@@ -13,5 +13,5 @@ groups:
   ubuntu: "'ubuntu' in os_version.distro"
 
 # Custom host variables
-compose:
-  ansible_user: "'ansible' if 'demo' in name_label"
+# compose:
+  # ansible_user: "'ansible' if 'demo' in name_label"
