@@ -24,7 +24,7 @@ spec:
     spec:
       containers:
         - name: xen-orchestra
-          image:  ronivay/xen-orchestra:5.211.1
+          image:  ronivay/xen-orchestra:5.213.0
           imagePullPolicy:  Always
 
           env:
