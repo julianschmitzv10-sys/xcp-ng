@@ -10,6 +10,8 @@
         },
         "ghcr.io/devcontainers-extra/features/ansible:2": {}
     },
+    // websocket-client is needed for xen-orchestra dynamic invetory
+    "onCreateCommand": "/usr/local/py-utils/venvs/ansible-core/bin/python -m pip install 'websocket-client>=1.0.0'",
     "remoteUser": "vscode",
     "containerEnv": {
         "KUBECONFIG": "${containerWorkspaceFolder}/.kubeconfig/k3s.yaml",
