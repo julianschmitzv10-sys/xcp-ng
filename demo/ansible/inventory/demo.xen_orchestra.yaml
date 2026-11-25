@@ -1,8 +1,8 @@
 # demo.xen_orchestra.yaml
 plugin: community.general.xen_orchestra
 
-use_ssl: false
-validate_certs: false
+use_ssl: true
+validate_certs: true
 
 use_vm_uuid: false
 use_host_uuid: false
