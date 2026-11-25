@@ -1,0 +1,32 @@
+# bootstrap/ansible/inventory/hosts.yaml
+
+# hosts:
+#   xcpng_host_testing_1:
+#     ansible_host: 10.0.10.10
+
+
+xcp_ng_hosts:
+  hosts:
+    xcpng_host_testing_1:
+      ansible_host: 10.0.10.10
+  vars:
+    ansible_user: root
+
+xcp_ng_pools:
+  children:
+    xcpng_testing_1:
+
+xcpng_testing_1:
+  hosts:
+    xcpng_host_testing_1:
+  
+masters:
+  hosts:
+    xcpng_host_testing_1:
+
+testing:
+  children:
+    xcpng_testing_1:
+
+
+    

@@ -1,0 +1,7 @@
+---
+- name: Test connection to all xcp-ng-hosts
+  hosts: xo_hosts
+  gather_facts: true
+  tasks:
+    - name: Ansible ping (SSH + Python check)
+      ansible.builtin.ping:

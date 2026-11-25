@@ -1,0 +1,33 @@
+{
+    "name": "xcp-ng",
+    // "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "features": {
+        "ghcr.io/devcontainers/features/kubectl-helm-minikube:1": {
+            "minikube": "none"
+        },
+        "ghcr.io/devcontainers-extra/features/ansible:2": {}
+    },
+    "remoteUser": "vscode",
+    "containerEnv": {
+        "KUBECONFIG": "${containerWorkspaceFolder}/.kubeconfig/k3s.yaml",
+        "ANSIBLE_CONFIG": "${containerWorkspaceFolder}/ansible.cfg"
+    },
+    "runArgs": [
+        "--env-file",
+        "${localWorkspaceFolder}/.secrets/.ansible/xo.env"
+    ],
+    "mounts": [
+        "source=${localEnv:HOME}/.gitconfig,target=/home/vscode/.gitconfig,type=bind,readonly"
+    ],
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "opentofu.vscode-opentofu",
+                "redhat.vscode-yaml"
+            ]
+        }
+    }
+}

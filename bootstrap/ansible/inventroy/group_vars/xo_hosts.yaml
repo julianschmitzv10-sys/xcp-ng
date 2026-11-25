@@ -1,0 +1,4 @@
+# bootstrap/ansible/inventory/group_vars/xo_hosts.yaml
+---
+ansible_user: root
+ansible_host: 10.0.10.10

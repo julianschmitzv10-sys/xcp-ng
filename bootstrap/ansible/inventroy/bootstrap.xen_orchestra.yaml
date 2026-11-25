@@ -1,0 +1,17 @@
+# bootstrap.xen_orchestra.yaml
+plugin: community.general.xen_orchestra
+
+use_ssl: false
+validate_certs: false
+
+use_vm_uuid: false
+use_host_uuid: false
+
+# Conditional groups
+# groups:
+#   demo: "'demo' in name_label"
+
+
+# Custom host variables
+compose:
+  ansible_host: "'test' if 'host' in type"
