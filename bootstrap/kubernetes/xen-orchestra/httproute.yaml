@@ -9,7 +9,7 @@ spec:
       namespace: gateways
 
   hostnames:
-    - xo.cls1.internal
+    - xo.cls1.molouchi.de
 
   rules:
     - matches:
