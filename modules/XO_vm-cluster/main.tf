@@ -32,9 +32,13 @@ resource "xenorchestra_vm" "node" {
     hostname               = "${var.node_name}-${count.index + 1}"
     cloud_config_extension = var.cloud_config_extension
   })
+  
+  dynamic "cdrom" {
+    for_each = var.guest-tools-iso != "" ? [1] : []
 
-  cdrom {
-    id = var.guest-tools-iso
+    content {
+      id = var.guest-tools-iso
+    }
   }
 
   dynamic "disk" {
