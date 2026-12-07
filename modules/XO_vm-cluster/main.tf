@@ -28,7 +28,7 @@ resource "xenorchestra_vm" "node" {
   memory_max = var.RAM_Gb * local.fak_1GB
   name_label = "${var.node_name}-${count.index + 1}"
   template   = var.template_id
-  cloud_config = templatefile("cloud_config.tftpl", {
+  cloud_config = templatefile("${path.module}/cloud_config.tftpl", {
     hostname               = "${var.node_name}-${count.index + 1}"
     cloud_config_extension = var.cloud_config_extension
   })
