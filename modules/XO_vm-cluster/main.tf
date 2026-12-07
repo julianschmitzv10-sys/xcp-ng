@@ -1,15 +1,5 @@
 # xcp-ng_vm-cluster/main.tf
 
-terraform {
-  required_version = "1.13.2"
-  required_providers {
-    xenorchestra = {
-      source  = "vatesfr/xenorchestra"
-      version = "0.41.2"
-    }
-  }
-}
-
 resource "xenorchestra_vm" "node" {
   count = var.node_count
 
