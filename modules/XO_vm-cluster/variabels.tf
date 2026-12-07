@@ -49,6 +49,7 @@ variable "cloud_config_extension" {
 variable "guest-tools-iso" {
   description = "The guest tools iso used to install guest tools"
   type        = string
+  default = ""
 }
 
 variable "storage_repositories" {
