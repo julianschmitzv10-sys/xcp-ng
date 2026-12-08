@@ -1,6 +1,6 @@
 # xcp-ng_vm-cluster/main.tf
 
-resource "xenorchestra_vm" "node" {
+resource "xenorchestra_vm" "nodes" {
   count = var.node_count
 
   resource_set = var.resource_set_id
